@@ -24,8 +24,9 @@ Our findings reveal a stark divergence in modern usability:
 Per user filtering requirements:
 1. Broad holding company entries (`Atom Inc. (formerly Squadhelp)`, `Replit Inc.`, and `NEOM Company`) were removed.
 2. Secondary TLD extensions (`.link` and `.info`) were removed to focus exclusively on premium `.com`, `.xyz`, `.sa`, `.today`, `.co`, `.io`, `.pro`, `.store` assets.
+3. Excluded target websites (`https://newmurabba.com` and `https://cityoftelosa.com`) were removed.
 
-This results in a refined master dataset of **62 high-precision buyer prospect records**, complete with verified contact details, decision-maker names, titles, LinkedIn URLs, phone numbers, and confidence scores (0–100).
+This results in a refined master dataset of **45 high-precision buyer prospect records**, complete with verified contact details, decision-maker names, titles, LinkedIn URLs, phone numbers, and confidence scores (0–100).
 
 ---
 
@@ -36,7 +37,7 @@ Each repository was benchmarked independently following an isolation protocol:
 2. **Environment Audit**: Tested on Windows 11 with Python 3.14.0, Git 2.40.1, and PowerShell.
 3. **Execution Verification**: Script invocations logged to `results/<repo>/logs.txt`.
 4. **Data Standardization**: Raw outputs written to `results/<repo>/raw.csv`, cleaned outputs to `results/<repo>/cleaned.csv`.
-5. **Master Synthesis & Filtering**: Deduplicated buyer leads merged into `master_prospects.csv` (62 rows) and `master_prospects.xlsx` with full provenance tracking.
+5. **Master Synthesis & Filtering**: Deduplicated buyer leads merged into `master_prospects.csv` (45 rows) and `master_prospects.xlsx` with full provenance tracking.
 
 ---
 
